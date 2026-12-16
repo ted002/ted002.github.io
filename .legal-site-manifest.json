@@ -1,0 +1,12 @@
+{
+  "generator": "scripts/build-legal-site.ts",
+  "files": [
+    ".nojekyll",
+    "ad-transfer/index.html",
+    "app-ads.txt",
+    "deletion/index.html",
+    "index.html",
+    "privacy/index.html",
+    "terms/index.html"
+  ]
+}
